@@ -1,7 +1,7 @@
 # Kansas NCLEX Pass-Rate Explorer
 
 **DATA 824 – Data Visualization and Acquisition · Final Project (Product Development)**
-Author: Jaime [Last name] · University of Kansas · December 2026
+Author: Jaime Kavanaugh · University of Kansas · December 2026
 
 An interactive R Shiny app that explores first-time NCLEX pass rates for every
 Kansas registered nurse (RN) and practical nurse (PN) education program from
@@ -33,12 +33,19 @@ install.packages(c("shiny", "ggplot2", "dplyr", "tidyr", "readr", "scales", "DT"
 shiny::runGitHub("kansas-nclex-dashboard", "Kavanaugh-KU")
 ```
 
-**Option 2: download and run locally.** Click **Code → Download ZIP**, unzip,
-open the folder in RStudio, then run:
+**Option 2: download and run locally.**
+
+1. On this page, click the green **Code** button → **Download ZIP**, then unzip it.
+2. Double-click **`kansas-nclex-dashboard.Rproj`** to open the project in RStudio
+   (this sets the working directory to the project folder).
+3. Install the packages above if needed, then run:
 
 ```r
 shiny::runApp()
 ```
+
+The tidy data files are included, so the app runs immediately. To rebuild them
+from the raw KSBN transcriptions, run `source("R/01_clean_data.R")` first.
 
 ## Where the data come from
 
@@ -66,6 +73,7 @@ kansas-nclex-dashboard/
 ├── ui.R                     # user interface (tabs, inputs)
 ├── server.R                 # reactive outputs
 ├── R/
+│   ├── _disable_autoload.R  # stops Shiny auto-running these scripts at launch
 │   ├── 01_clean_data.R      # raw CSV -> tidy data (reproducible pipeline)
 │   ├── 02_export_figures.R  # saves chart PNGs used in the slide deck
 │   └── plots.R              # chart functions shared by the app and the export script
@@ -74,6 +82,7 @@ kansas-nclex-dashboard/
 │   ├── nclex_benchmarks.csv # Kansas and national rates by exam and year
 │   └── raw/                 # KSBN source PDFs and transcribed wide CSVs
 ├── figures/                 # exported charts
+├── kansas-nclex-dashboard.Rproj  # open this in RStudio
 └── README.md
 ```
 
