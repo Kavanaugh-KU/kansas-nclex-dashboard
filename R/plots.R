@@ -72,14 +72,12 @@ plot_heat <- function(type_sel = "ADN", threshold = 80, sort_by = "ngn", base_si
     geom_text(data = dark,  aes(label = txt), color = "white", size = 3.8) +
     geom_text(data = light, aes(label = txt), color = ink, size = 3.8) +
     scale_fill_gradient(low = "#cce3fd", high = "#0e3d7e", limits = c(40, 100),
-                        breaks = c(40, 60, 80, 100),
-                        na.value = "#f0f0f0", name = "Pass rate (%)") +
+                        na.value = "#f0f0f0", guide = "none") +  # each cell is labeled, so no legend needed
     labs(title = paste0(type_names[type_sel], " programs, 2021-2025"),
-         subtitle = paste0("Red outline and '!' = below ", threshold, "%. Strongest 2023-25 programs at top."),
+         subtitle = paste0("Darker = higher pass rate. Red outline and '!' = below ", threshold, "%. Strongest 2023-25 at top."),
          x = NULL, y = NULL, caption = source_caption) +
     theme_nclex(base_size) +
-    theme(panel.grid.major = element_blank(), panel.grid.minor = element_blank(),
-          legend.position = "bottom")
+    theme(panel.grid.major = element_blank(), panel.grid.minor = element_blank())
 }
 
 plot_compare <- function(labels) {
