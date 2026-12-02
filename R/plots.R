@@ -54,26 +54,32 @@ plot_heat <- function(type_sel = "ADN", threshold = 80, sort_by = "ngn", base_si
     mutate(ngn = ifelse(is.nan(ngn), -Inf, ngn))
   lev <- if (sort_by == "ngn") ord$label[order(ord$ngn)] else sort(unique(d$label), decreasing = TRUE)
   d <- d %>% mutate(label = factor(label, levels = lev),
+                    yr = factor(year),
                     below = !is.na(pass_rate) & pass_rate < threshold,
                     txt = case_when(!is.na(pass_rate) ~ sprintf("%.0f%s", pass_rate, ifelse(below, "!", "")),
                                     status == "new program (no rate yet)" ~ "new",
                                     status == "no graduates tested" ~ "n/a",
                                     TRUE ~ ""))
-  ggplot(d, aes(factor(year), label)) +
+  # Text color is chosen per cell (white on dark tiles, dark on light tiles)
+  # using two plain layers instead of a color scale.
+  dark  <- d %>% filter(!is.na(pass_rate) & pass_rate >= 88)
+  light <- d %>% filter(!(!is.na(pass_rate) & pass_rate >= 88))
+  flag  <- d %>% filter(below)
+  ggplot(d, aes(x = yr, y = label)) +
     geom_tile(aes(fill = pass_rate), color = "white", linewidth = 1.5) +
-    geom_tile(data = filter(d, below), fill = NA, color = critical, linewidth = 1.1,
+    geom_tile(data = flag, fill = NA, color = critical, linewidth = 1.1,
               width = 0.92, height = 0.86) +
-    geom_text(aes(label = txt, color = !is.na(pass_rate) & pass_rate >= 88), size = 3.8) +
+    geom_text(data = dark,  aes(label = txt), color = "white", size = 3.8) +
+    geom_text(data = light, aes(label = txt), color = ink, size = 3.8) +
     scale_fill_gradient(low = "#cce3fd", high = "#0e3d7e", limits = c(40, 100),
+                        breaks = c(40, 60, 80, 100),
                         na.value = "#f0f0f0", name = "Pass rate (%)") +
-    scale_color_manual(values = c(`TRUE` = "white", `FALSE` = ink), guide = "none") +
-    scale_x_discrete(position = "top") +
     labs(title = paste0(type_names[type_sel], " programs, 2021-2025"),
          subtitle = paste0("Red outline and '!' = below ", threshold, "%. Strongest 2023-25 programs at top."),
          x = NULL, y = NULL, caption = source_caption) +
     theme_nclex(base_size) +
-    theme(panel.grid = element_blank(), legend.position = "bottom",
-          legend.key.width = unit(2, "cm"))
+    theme(panel.grid.major = element_blank(), panel.grid.minor = element_blank(),
+          legend.position = "bottom")
 }
 
 plot_compare <- function(labels) {
