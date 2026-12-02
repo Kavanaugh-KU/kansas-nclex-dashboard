@@ -1,0 +1,311 @@
+exam,type,program,label,year,era,pass_rate,status,alltime_2025,avg_3yr
+RN,BSN,Baker University,Baker University (BSN),2021,Pre-NGN (2021-2022),95.71,reported,87.1,92.72
+RN,BSN,Baker University,Baker University (BSN),2022,Pre-NGN (2021-2022),88.61,reported,87.1,92.72
+RN,BSN,Baker University,Baker University (BSN),2023,NGN (2023-2025),96.77,reported,87.1,92.72
+RN,BSN,Baker University,Baker University (BSN),2024,NGN (2023-2025),94.34,reported,87.1,92.72
+RN,BSN,Baker University,Baker University (BSN),2025,NGN (2023-2025),87.04,reported,87.1,92.72
+RN,ADN,Barton Community College,Barton Community College (ADN),2021,Pre-NGN (2021-2022),83.33,reported,87.5,94.88
+RN,ADN,Barton Community College,Barton Community College (ADN),2022,Pre-NGN (2021-2022),89.66,reported,87.5,94.88
+RN,ADN,Barton Community College,Barton Community College (ADN),2023,NGN (2023-2025),96,reported,87.5,94.88
+RN,ADN,Barton Community College,Barton Community College (ADN),2024,NGN (2023-2025),100,reported,87.5,94.88
+RN,ADN,Barton Community College,Barton Community College (ADN),2025,NGN (2023-2025),88.64,reported,87.5,94.88
+RN,BSN,Benedictine College,Benedictine College (BSN),2021,Pre-NGN (2021-2022),96.88,reported,94.29,96.07
+RN,BSN,Benedictine College,Benedictine College (BSN),2022,Pre-NGN (2021-2022),93.1,reported,94.29,96.07
+RN,BSN,Benedictine College,Benedictine College (BSN),2023,NGN (2023-2025),96.77,reported,94.29,96.07
+RN,BSN,Benedictine College,Benedictine College (BSN),2024,NGN (2023-2025),97.14,reported,94.29,96.07
+RN,BSN,Benedictine College,Benedictine College (BSN),2025,NGN (2023-2025),94.29,reported,94.29,96.07
+RN,BSN,Bethel College,Bethel College (BSN),2021,Pre-NGN (2021-2022),83.33,reported,66.67,93.92
+RN,BSN,Bethel College,Bethel College (BSN),2022,Pre-NGN (2021-2022),100,reported,66.67,93.92
+RN,BSN,Bethel College,Bethel College (BSN),2023,NGN (2023-2025),100,reported,66.67,93.92
+RN,BSN,Bethel College,Bethel College (BSN),2024,NGN (2023-2025),92.86,reported,66.67,93.92
+RN,BSN,Bethel College,Bethel College (BSN),2025,NGN (2023-2025),88.89,reported,66.67,93.92
+RN,ADN,Butler Community College,Butler Community College (ADN),2021,Pre-NGN (2021-2022),79,reported,84.62,91.63
+RN,ADN,Butler Community College,Butler Community College (ADN),2022,Pre-NGN (2021-2022),74.31,reported,84.62,91.63
+RN,ADN,Butler Community College,Butler Community College (ADN),2023,NGN (2023-2025),88.62,reported,84.62,91.63
+RN,ADN,Butler Community College,Butler Community College (ADN),2024,NGN (2023-2025),97.62,reported,84.62,91.63
+RN,ADN,Butler Community College,Butler Community College (ADN),2025,NGN (2023-2025),88.64,reported,84.62,91.63
+RN,ADN,Cloud County Community College,Cloud County Community College (ADN),2021,Pre-NGN (2021-2022),72.22,reported,92.31,89.5
+RN,ADN,Cloud County Community College,Cloud County Community College (ADN),2022,Pre-NGN (2021-2022),78.57,reported,92.31,89.5
+RN,ADN,Cloud County Community College,Cloud County Community College (ADN),2023,NGN (2023-2025),90,reported,92.31,89.5
+RN,ADN,Cloud County Community College,Cloud County Community College (ADN),2024,NGN (2023-2025),86.49,reported,92.31,89.5
+RN,ADN,Cloud County Community College,Cloud County Community College (ADN),2025,NGN (2023-2025),92,reported,92.31,89.5
+RN,ADN,Coffeyville Community College,Coffeyville Community College (ADN),2021,Pre-NGN (2021-2022),73.68,reported,100,100
+RN,ADN,Coffeyville Community College,Coffeyville Community College (ADN),2022,Pre-NGN (2021-2022),64.71,reported,100,100
+RN,ADN,Coffeyville Community College,Coffeyville Community College (ADN),2023,NGN (2023-2025),100,reported,100,100
+RN,ADN,Coffeyville Community College,Coffeyville Community College (ADN),2024,NGN (2023-2025),100,reported,100,100
+RN,ADN,Coffeyville Community College,Coffeyville Community College (ADN),2025,NGN (2023-2025),100,reported,100,100
+RN,ADN,Colby Community College,Colby Community College (ADN),2021,Pre-NGN (2021-2022),85,reported,69.44,88.51
+RN,ADN,Colby Community College,Colby Community College (ADN),2022,Pre-NGN (2021-2022),82.35,reported,69.44,88.51
+RN,ADN,Colby Community College,Colby Community College (ADN),2023,NGN (2023-2025),100,reported,69.44,88.51
+RN,ADN,Colby Community College,Colby Community College (ADN),2024,NGN (2023-2025),78.57,reported,69.44,88.51
+RN,ADN,Colby Community College,Colby Community College (ADN),2025,NGN (2023-2025),86.96,reported,69.44,88.51
+RN,ADN,Dodge City Community College,Dodge City Community College (ADN),2021,Pre-NGN (2021-2022),77.78,reported,93.33,96.97
+RN,ADN,Dodge City Community College,Dodge City Community College (ADN),2022,Pre-NGN (2021-2022),88.89,reported,93.33,96.97
+RN,ADN,Dodge City Community College,Dodge City Community College (ADN),2023,NGN (2023-2025),100,reported,93.33,96.97
+RN,ADN,Dodge City Community College,Dodge City Community College (ADN),2024,NGN (2023-2025),90.91,reported,93.33,96.97
+RN,ADN,Dodge City Community College,Dodge City Community College (ADN),2025,NGN (2023-2025),100,reported,93.33,96.97
+RN,ADN,Donnelly College,Donnelly College (ADN),2021,Pre-NGN (2021-2022),NA,no graduates tested,68.42,70.08
+RN,ADN,Donnelly College,Donnelly College (ADN),2022,Pre-NGN (2021-2022),54.55,reported,68.42,70.08
+RN,ADN,Donnelly College,Donnelly College (ADN),2023,NGN (2023-2025),68.75,reported,68.42,70.08
+RN,ADN,Donnelly College,Donnelly College (ADN),2024,NGN (2023-2025),77.78,reported,68.42,70.08
+RN,ADN,Donnelly College,Donnelly College (ADN),2025,NGN (2023-2025),65.38,reported,68.42,70.08
+RN,BSN,Emporia State University,Emporia State University (BSN),2021,Pre-NGN (2021-2022),84.78,reported,88.68,88.98
+RN,BSN,Emporia State University,Emporia State University (BSN),2022,Pre-NGN (2021-2022),81.17,reported,88.68,88.98
+RN,BSN,Emporia State University,Emporia State University (BSN),2023,NGN (2023-2025),86.44,reported,88.68,88.98
+RN,BSN,Emporia State University,Emporia State University (BSN),2024,NGN (2023-2025),90.91,reported,88.68,88.98
+RN,BSN,Emporia State University,Emporia State University (BSN),2025,NGN (2023-2025),89.58,reported,88.68,88.98
+RN,BSN,Fort Hays State University,Fort Hays State University (BSN),2021,Pre-NGN (2021-2022),95.35,reported,96.2,97.64
+RN,BSN,Fort Hays State University,Fort Hays State University (BSN),2022,Pre-NGN (2021-2022),93.33,reported,96.2,97.64
+RN,BSN,Fort Hays State University,Fort Hays State University (BSN),2023,NGN (2023-2025),95.56,reported,96.2,97.64
+RN,BSN,Fort Hays State University,Fort Hays State University (BSN),2024,NGN (2023-2025),100,reported,96.2,97.64
+RN,BSN,Fort Hays State University,Fort Hays State University (BSN),2025,NGN (2023-2025),97.37,reported,96.2,97.64
+RN,ADN,Fort Hays Tech | NC - Beloit,Fort Hays Tech | NC - Beloit (ADN),2021,Pre-NGN (2021-2022),NA,not operating,84.21,91.29
+RN,ADN,Fort Hays Tech | NC - Beloit,Fort Hays Tech | NC - Beloit (ADN),2022,Pre-NGN (2021-2022),NA,new program (no rate yet),84.21,91.29
+RN,ADN,Fort Hays Tech | NC - Beloit,Fort Hays Tech | NC - Beloit (ADN),2023,NGN (2023-2025),93.33,reported,84.21,91.29
+RN,ADN,Fort Hays Tech | NC - Beloit,Fort Hays Tech | NC - Beloit (ADN),2024,NGN (2023-2025),92.31,reported,84.21,91.29
+RN,ADN,Fort Hays Tech | NC - Beloit,Fort Hays Tech | NC - Beloit (ADN),2025,NGN (2023-2025),88.24,reported,84.21,91.29
+RN,ADN,Fort Hays Tech | NC - Hays,Fort Hays Tech | NC - Hays (ADN),2021,Pre-NGN (2021-2022),79.31,reported,74.29,93.79
+RN,ADN,Fort Hays Tech | NC - Hays,Fort Hays Tech | NC - Hays (ADN),2022,Pre-NGN (2021-2022),73.08,reported,74.29,93.79
+RN,ADN,Fort Hays Tech | NC - Hays,Fort Hays Tech | NC - Hays (ADN),2023,NGN (2023-2025),95.65,reported,74.29,93.79
+RN,ADN,Fort Hays Tech | NC - Hays,Fort Hays Tech | NC - Hays (ADN),2024,NGN (2023-2025),100,reported,74.29,93.79
+RN,ADN,Fort Hays Tech | NC - Hays,Fort Hays Tech | NC - Hays (ADN),2025,NGN (2023-2025),85.71,reported,74.29,93.79
+RN,ADN,Fort Scott Community College,Fort Scott Community College (ADN),2021,Pre-NGN (2021-2022),62.86,reported,61.9,85.63
+RN,ADN,Fort Scott Community College,Fort Scott Community College (ADN),2022,Pre-NGN (2021-2022),69.57,reported,61.9,85.63
+RN,ADN,Fort Scott Community College,Fort Scott Community College (ADN),2023,NGN (2023-2025),78.95,reported,61.9,85.63
+RN,ADN,Fort Scott Community College,Fort Scott Community College (ADN),2024,NGN (2023-2025),93.33,reported,61.9,85.63
+RN,ADN,Fort Scott Community College,Fort Scott Community College (ADN),2025,NGN (2023-2025),84.62,reported,61.9,85.63
+RN,ADN,Galen College of Nursing,Galen College of Nursing (ADN),2021,Pre-NGN (2021-2022),NA,not operating,94.59,NA
+RN,ADN,Galen College of Nursing,Galen College of Nursing (ADN),2022,Pre-NGN (2021-2022),NA,not operating,94.59,NA
+RN,ADN,Galen College of Nursing,Galen College of Nursing (ADN),2023,NGN (2023-2025),NA,not operating,94.59,NA
+RN,ADN,Galen College of Nursing,Galen College of Nursing (ADN),2024,NGN (2023-2025),NA,new program (no rate yet),94.59,NA
+RN,ADN,Galen College of Nursing,Galen College of Nursing (ADN),2025,NGN (2023-2025),94.44,reported,94.59,NA
+RN,ADN,Garden City Community College,Garden City Community College (ADN),2021,Pre-NGN (2021-2022),95.45,reported,100,96.83
+RN,ADN,Garden City Community College,Garden City Community College (ADN),2022,Pre-NGN (2021-2022),88.24,reported,100,96.83
+RN,ADN,Garden City Community College,Garden City Community College (ADN),2023,NGN (2023-2025),90.48,reported,100,96.83
+RN,ADN,Garden City Community College,Garden City Community College (ADN),2024,NGN (2023-2025),100,reported,100,96.83
+RN,ADN,Garden City Community College,Garden City Community College (ADN),2025,NGN (2023-2025),100,reported,100,96.83
+RN,BSN,Hesston College,Hesston College (BSN),2021,Pre-NGN (2021-2022),89.13,reported,89.29,92.97
+RN,BSN,Hesston College,Hesston College (BSN),2022,Pre-NGN (2021-2022),89.47,reported,89.29,92.97
+RN,BSN,Hesston College,Hesston College (BSN),2023,NGN (2023-2025),96.97,reported,89.29,92.97
+RN,BSN,Hesston College,Hesston College (BSN),2024,NGN (2023-2025),94.44,reported,89.29,92.97
+RN,BSN,Hesston College,Hesston College (BSN),2025,NGN (2023-2025),87.5,reported,89.29,92.97
+RN,ADN,Highland Community College,Highland Community College (ADN),2021,Pre-NGN (2021-2022),88.46,reported,86.36,90.48
+RN,ADN,Highland Community College,Highland Community College (ADN),2022,Pre-NGN (2021-2022),67.74,reported,86.36,90.48
+RN,ADN,Highland Community College,Highland Community College (ADN),2023,NGN (2023-2025),96,reported,86.36,90.48
+RN,ADN,Highland Community College,Highland Community College (ADN),2024,NGN (2023-2025),93.1,reported,86.36,90.48
+RN,ADN,Highland Community College,Highland Community College (ADN),2025,NGN (2023-2025),82.35,reported,86.36,90.48
+RN,ADN,Hutchinson Community College,Hutchinson Community College (ADN),2021,Pre-NGN (2021-2022),84.06,reported,88.3,93.86
+RN,ADN,Hutchinson Community College,Hutchinson Community College (ADN),2022,Pre-NGN (2021-2022),89.83,reported,88.3,93.86
+RN,ADN,Hutchinson Community College,Hutchinson Community College (ADN),2023,NGN (2023-2025),91.18,reported,88.3,93.86
+RN,ADN,Hutchinson Community College,Hutchinson Community College (ADN),2024,NGN (2023-2025),98.82,reported,88.3,93.86
+RN,ADN,Hutchinson Community College,Hutchinson Community College (ADN),2025,NGN (2023-2025),91.57,reported,88.3,93.86
+RN,ADN,Johnson County Comm. College,Johnson County Comm. College (ADN),2021,Pre-NGN (2021-2022),91.3,reported,93.65,97.16
+RN,ADN,Johnson County Comm. College,Johnson County Comm. College (ADN),2022,Pre-NGN (2021-2022),94.29,reported,93.65,97.16
+RN,ADN,Johnson County Comm. College,Johnson County Comm. College (ADN),2023,NGN (2023-2025),100,reported,93.65,97.16
+RN,ADN,Johnson County Comm. College,Johnson County Comm. College (ADN),2024,NGN (2023-2025),98.25,reported,93.65,97.16
+RN,ADN,Johnson County Comm. College,Johnson County Comm. College (ADN),2025,NGN (2023-2025),93.22,reported,93.65,97.16
+RN,ADN,Kansas City KS Comm. College,Kansas City KS Comm. College (ADN),2021,Pre-NGN (2021-2022),78.38,reported,87.5,91.2
+RN,ADN,Kansas City KS Comm. College,Kansas City KS Comm. College (ADN),2022,Pre-NGN (2021-2022),82.86,reported,87.5,91.2
+RN,ADN,Kansas City KS Comm. College,Kansas City KS Comm. College (ADN),2023,NGN (2023-2025),86.3,reported,87.5,91.2
+RN,ADN,Kansas City KS Comm. College,Kansas City KS Comm. College (ADN),2024,NGN (2023-2025),96.08,reported,87.5,91.2
+RN,ADN,Kansas City KS Comm. College,Kansas City KS Comm. College (ADN),2025,NGN (2023-2025),91.23,reported,87.5,91.2
+RN,BSN,Kansas Wesleyan University,Kansas Wesleyan University (BSN),2021,Pre-NGN (2021-2022),80,reported,100,100
+RN,BSN,Kansas Wesleyan University,Kansas Wesleyan University (BSN),2022,Pre-NGN (2021-2022),66.67,reported,100,100
+RN,BSN,Kansas Wesleyan University,Kansas Wesleyan University (BSN),2023,NGN (2023-2025),100,reported,100,100
+RN,BSN,Kansas Wesleyan University,Kansas Wesleyan University (BSN),2024,NGN (2023-2025),100,reported,100,100
+RN,BSN,Kansas Wesleyan University,Kansas Wesleyan University (BSN),2025,NGN (2023-2025),100,reported,100,100
+RN,ADN,Labette Community College,Labette Community College (ADN),2021,Pre-NGN (2021-2022),90,reported,96.67,98.89
+RN,ADN,Labette Community College,Labette Community College (ADN),2022,Pre-NGN (2021-2022),91.67,reported,96.67,98.89
+RN,ADN,Labette Community College,Labette Community College (ADN),2023,NGN (2023-2025),100,reported,96.67,98.89
+RN,ADN,Labette Community College,Labette Community College (ADN),2024,NGN (2023-2025),100,reported,96.67,98.89
+RN,ADN,Labette Community College,Labette Community College (ADN),2025,NGN (2023-2025),96.67,reported,96.67,98.89
+RN,ADN,Manhattan Area Tech College,Manhattan Area Tech College (ADN),2021,Pre-NGN (2021-2022),96.15,reported,91.67,94.25
+RN,ADN,Manhattan Area Tech College,Manhattan Area Tech College (ADN),2022,Pre-NGN (2021-2022),84.85,reported,91.67,94.25
+RN,ADN,Manhattan Area Tech College,Manhattan Area Tech College (ADN),2023,NGN (2023-2025),95.83,reported,91.67,94.25
+RN,ADN,Manhattan Area Tech College,Manhattan Area Tech College (ADN),2024,NGN (2023-2025),96,reported,91.67,94.25
+RN,ADN,Manhattan Area Tech College,Manhattan Area Tech College (ADN),2025,NGN (2023-2025),90.91,reported,91.67,94.25
+RN,BSN,MidAmerica Nazarene University,MidAmerica Nazarene University (BSN),2021,Pre-NGN (2021-2022),83.11,reported,84.85,89.48
+RN,BSN,MidAmerica Nazarene University,MidAmerica Nazarene University (BSN),2022,Pre-NGN (2021-2022),81.21,reported,84.85,89.48
+RN,BSN,MidAmerica Nazarene University,MidAmerica Nazarene University (BSN),2023,NGN (2023-2025),88.79,reported,84.85,89.48
+RN,BSN,MidAmerica Nazarene University,MidAmerica Nazarene University (BSN),2024,NGN (2023-2025),91.59,reported,84.85,89.48
+RN,BSN,MidAmerica Nazarene University,MidAmerica Nazarene University (BSN),2025,NGN (2023-2025),88.07,reported,84.85,89.48
+RN,ADN,Neosho County Comm. College,Neosho County Comm. College (ADN),2021,Pre-NGN (2021-2022),83.15,reported,75.81,84.62
+RN,ADN,Neosho County Comm. College,Neosho County Comm. College (ADN),2022,Pre-NGN (2021-2022),83.93,reported,75.81,84.62
+RN,ADN,Neosho County Comm. College,Neosho County Comm. College (ADN),2023,NGN (2023-2025),84.75,reported,75.81,84.62
+RN,ADN,Neosho County Comm. College,Neosho County Comm. College (ADN),2024,NGN (2023-2025),85.45,reported,75.81,84.62
+RN,ADN,Neosho County Comm. College,Neosho County Comm. College (ADN),2025,NGN (2023-2025),83.67,reported,75.81,84.62
+RN,BSN,Newman University,Newman University (BSN),2021,Pre-NGN (2021-2022),70.73,reported,73.68,85.84
+RN,BSN,Newman University,Newman University (BSN),2022,Pre-NGN (2021-2022),80.49,reported,73.68,85.84
+RN,BSN,Newman University,Newman University (BSN),2023,NGN (2023-2025),88.37,reported,73.68,85.84
+RN,BSN,Newman University,Newman University (BSN),2024,NGN (2023-2025),83.78,reported,73.68,85.84
+RN,BSN,Newman University,Newman University (BSN),2025,NGN (2023-2025),85.37,reported,73.68,85.84
+RN,BSN,Ottawa University,Ottawa University (BSN),2021,Pre-NGN (2021-2022),NA,not operating,66.67,NA
+RN,BSN,Ottawa University,Ottawa University (BSN),2022,Pre-NGN (2021-2022),NA,not operating,66.67,NA
+RN,BSN,Ottawa University,Ottawa University (BSN),2023,NGN (2023-2025),NA,new program (no rate yet),66.67,NA
+RN,BSN,Ottawa University,Ottawa University (BSN),2024,NGN (2023-2025),NA,not operating,66.67,NA
+RN,BSN,Ottawa University,Ottawa University (BSN),2025,NGN (2023-2025),69.23,reported,66.67,NA
+RN,BSN,Pittsburg State University,Pittsburg State University (BSN),2021,Pre-NGN (2021-2022),82.56,reported,97.62,96.34
+RN,BSN,Pittsburg State University,Pittsburg State University (BSN),2022,Pre-NGN (2021-2022),87.8,reported,97.62,96.34
+RN,BSN,Pittsburg State University,Pittsburg State University (BSN),2023,NGN (2023-2025),94.05,reported,97.62,96.34
+RN,BSN,Pittsburg State University,Pittsburg State University (BSN),2024,NGN (2023-2025),97.4,reported,97.62,96.34
+RN,BSN,Pittsburg State University,Pittsburg State University (BSN),2025,NGN (2023-2025),97.56,reported,97.62,96.34
+RN,ADN,Rasmussen College,Rasmussen College (ADN),2021,Pre-NGN (2021-2022),66.88,reported,76.43,87.32
+RN,ADN,Rasmussen College,Rasmussen College (ADN),2022,Pre-NGN (2021-2022),71.26,reported,76.43,87.32
+RN,ADN,Rasmussen College,Rasmussen College (ADN),2023,NGN (2023-2025),84.56,reported,76.43,87.32
+RN,ADN,Rasmussen College,Rasmussen College (ADN),2024,NGN (2023-2025),89.9,reported,76.43,87.32
+RN,ADN,Rasmussen College,Rasmussen College (ADN),2025,NGN (2023-2025),87.5,reported,76.43,87.32
+RN,BSN,Rasmussen College,Rasmussen College (BSN),2021,Pre-NGN (2021-2022),86.36,reported,64.71,85.61
+RN,BSN,Rasmussen College,Rasmussen College (BSN),2022,Pre-NGN (2021-2022),79.55,reported,64.71,85.61
+RN,BSN,Rasmussen College,Rasmussen College (BSN),2023,NGN (2023-2025),91.67,reported,64.71,85.61
+RN,BSN,Rasmussen College,Rasmussen College (BSN),2024,NGN (2023-2025),83.33,reported,64.71,85.61
+RN,BSN,Rasmussen College,Rasmussen College (BSN),2025,NGN (2023-2025),81.82,reported,64.71,85.61
+RN,ADN,Salina Area Technical College,Salina Area Technical College (ADN),2021,Pre-NGN (2021-2022),100,reported,91.67,92.68
+RN,ADN,Salina Area Technical College,Salina Area Technical College (ADN),2022,Pre-NGN (2021-2022),89.47,reported,91.67,92.68
+RN,ADN,Salina Area Technical College,Salina Area Technical College (ADN),2023,NGN (2023-2025),95.83,reported,91.67,92.68
+RN,ADN,Salina Area Technical College,Salina Area Technical College (ADN),2024,NGN (2023-2025),91.3,reported,91.67,92.68
+RN,ADN,Salina Area Technical College,Salina Area Technical College (ADN),2025,NGN (2023-2025),90.91,reported,91.67,92.68
+RN,ADN,Seward County Comm. College,Seward County Comm. College (ADN),2021,Pre-NGN (2021-2022),87.1,reported,68.97,78.23
+RN,ADN,Seward County Comm. College,Seward County Comm. College (ADN),2022,Pre-NGN (2021-2022),47.62,reported,68.97,78.23
+RN,ADN,Seward County Comm. College,Seward County Comm. College (ADN),2023,NGN (2023-2025),85.71,reported,68.97,78.23
+RN,ADN,Seward County Comm. College,Seward County Comm. College (ADN),2024,NGN (2023-2025),68.97,reported,68.97,78.23
+RN,ADN,Seward County Comm. College,Seward County Comm. College (ADN),2025,NGN (2023-2025),80,reported,68.97,78.23
+RN,BSN,University of Kansas SON,University of Kansas SON (BSN),2021,Pre-NGN (2021-2022),92.48,reported,93.98,95.49
+RN,BSN,University of Kansas SON,University of Kansas SON (BSN),2022,Pre-NGN (2021-2022),84.5,reported,93.98,95.49
+RN,BSN,University of Kansas SON,University of Kansas SON (BSN),2023,NGN (2023-2025),93.6,reported,93.98,95.49
+RN,BSN,University of Kansas SON,University of Kansas SON (BSN),2024,NGN (2023-2025),98.39,reported,93.98,95.49
+RN,BSN,University of Kansas SON,University of Kansas SON (BSN),2025,NGN (2023-2025),94.49,reported,93.98,95.49
+RN,BSN,University of St. Mary,University of St. Mary (BSN),2021,Pre-NGN (2021-2022),94.83,reported,94.87,96.81
+RN,BSN,University of St. Mary,University of St. Mary (BSN),2022,Pre-NGN (2021-2022),76.09,reported,94.87,96.81
+RN,BSN,University of St. Mary,University of St. Mary (BSN),2023,NGN (2023-2025),97.06,reported,94.87,96.81
+RN,BSN,University of St. Mary,University of St. Mary (BSN),2024,NGN (2023-2025),96.15,reported,94.87,96.81
+RN,BSN,University of St. Mary,University of St. Mary (BSN),2025,NGN (2023-2025),97.22,reported,94.87,96.81
+RN,BSN,Washburn University,Washburn University (BSN),2021,Pre-NGN (2021-2022),83.22,reported,91.74,93.43
+RN,BSN,Washburn University,Washburn University (BSN),2022,Pre-NGN (2021-2022),79.72,reported,91.74,93.43
+RN,BSN,Washburn University,Washburn University (BSN),2023,NGN (2023-2025),91.55,reported,91.74,93.43
+RN,BSN,Washburn University,Washburn University (BSN),2024,NGN (2023-2025),97.5,reported,91.74,93.43
+RN,BSN,Washburn University,Washburn University (BSN),2025,NGN (2023-2025),91.23,reported,91.74,93.43
+RN,BSN,Wichita State University,Wichita State University (BSN),2021,Pre-NGN (2021-2022),80.92,reported,85.4,91.71
+RN,BSN,Wichita State University,Wichita State University (BSN),2022,Pre-NGN (2021-2022),84.43,reported,85.4,91.71
+RN,BSN,Wichita State University,Wichita State University (BSN),2023,NGN (2023-2025),91.6,reported,85.4,91.71
+RN,BSN,Wichita State University,Wichita State University (BSN),2024,NGN (2023-2025),95.38,reported,85.4,91.71
+RN,BSN,Wichita State University,Wichita State University (BSN),2025,NGN (2023-2025),88.14,reported,85.4,91.71
+RN,ADN,WSU Tech,WSU Tech (ADN),2021,Pre-NGN (2021-2022),NA,not operating,77.42,71.65
+RN,ADN,WSU Tech,WSU Tech (ADN),2022,Pre-NGN (2021-2022),NA,not operating,77.42,71.65
+RN,ADN,WSU Tech,WSU Tech (ADN),2023,NGN (2023-2025),NA,new program (no rate yet),77.42,71.65
+RN,ADN,WSU Tech,WSU Tech (ADN),2024,NGN (2023-2025),65.52,reported,77.42,71.65
+RN,ADN,WSU Tech,WSU Tech (ADN),2025,NGN (2023-2025),77.78,reported,77.42,71.65
+PN,PN,Allied Health Career Training,Allied Health Career Training (PN),2021,Pre-NGN (2021-2022),NA,not operating,100,100
+PN,PN,Allied Health Career Training,Allied Health Career Training (PN),2022,Pre-NGN (2021-2022),NA,not operating,100,100
+PN,PN,Allied Health Career Training,Allied Health Career Training (PN),2023,NGN (2023-2025),NA,not operating,100,100
+PN,PN,Allied Health Career Training,Allied Health Career Training (PN),2024,NGN (2023-2025),NA,new program (no rate yet),100,100
+PN,PN,Allied Health Career Training,Allied Health Career Training (PN),2025,NGN (2023-2025),100,reported,100,100
+PN,PN,Barton Community College,Barton Community College (PN),2021,Pre-NGN (2021-2022),100,reported,100,100
+PN,PN,Barton Community College,Barton Community College (PN),2022,Pre-NGN (2021-2022),96.88,reported,100,100
+PN,PN,Barton Community College,Barton Community College (PN),2023,NGN (2023-2025),100,reported,100,100
+PN,PN,Barton Community College,Barton Community College (PN),2024,NGN (2023-2025),100,reported,100,100
+PN,PN,Barton Community College,Barton Community College (PN),2025,NGN (2023-2025),100,reported,100,100
+PN,PN,Butler Community College,Butler Community College (PN),2021,Pre-NGN (2021-2022),70.59,reported,100,98.15
+PN,PN,Butler Community College,Butler Community College (PN),2022,Pre-NGN (2021-2022),100,reported,100,98.15
+PN,PN,Butler Community College,Butler Community College (PN),2023,NGN (2023-2025),100,reported,100,98.15
+PN,PN,Butler Community College,Butler Community College (PN),2024,NGN (2023-2025),94.44,reported,100,98.15
+PN,PN,Butler Community College,Butler Community College (PN),2025,NGN (2023-2025),100,reported,100,98.15
+PN,PN,Coffeyville Comm. College,Coffeyville Comm. College (PN),2021,Pre-NGN (2021-2022),83.33,reported,100,100
+PN,PN,Coffeyville Comm. College,Coffeyville Comm. College (PN),2022,Pre-NGN (2021-2022),100,reported,100,100
+PN,PN,Coffeyville Comm. College,Coffeyville Comm. College (PN),2023,NGN (2023-2025),100,reported,100,100
+PN,PN,Coffeyville Comm. College,Coffeyville Comm. College (PN),2024,NGN (2023-2025),100,reported,100,100
+PN,PN,Coffeyville Comm. College,Coffeyville Comm. College (PN),2025,NGN (2023-2025),100,reported,100,100
+PN,PN,Colby Community College,Colby Community College (PN),2021,Pre-NGN (2021-2022),87.1,reported,96.3,94.87
+PN,PN,Colby Community College,Colby Community College (PN),2022,Pre-NGN (2021-2022),90.48,reported,96.3,94.87
+PN,PN,Colby Community College,Colby Community College (PN),2023,NGN (2023-2025),100,reported,96.3,94.87
+PN,PN,Colby Community College,Colby Community College (PN),2024,NGN (2023-2025),96.15,reported,96.3,94.87
+PN,PN,Colby Community College,Colby Community College (PN),2025,NGN (2023-2025),88.46,reported,96.3,94.87
+PN,PN,Dodge City Comm. College,Dodge City Comm. College (PN),2021,Pre-NGN (2021-2022),NA,no graduates tested,100,100
+PN,PN,Dodge City Comm. College,Dodge City Comm. College (PN),2022,Pre-NGN (2021-2022),100,reported,100,100
+PN,PN,Dodge City Comm. College,Dodge City Comm. College (PN),2023,NGN (2023-2025),100,reported,100,100
+PN,PN,Dodge City Comm. College,Dodge City Comm. College (PN),2024,NGN (2023-2025),NA,no graduates tested,100,100
+PN,PN,Dodge City Comm. College,Dodge City Comm. College (PN),2025,NGN (2023-2025),100,reported,100,100
+PN,PN,Donnelly College,Donnelly College (PN),2021,Pre-NGN (2021-2022),80,reported,58.44,72.19
+PN,PN,Donnelly College,Donnelly College (PN),2022,Pre-NGN (2021-2022),87.1,reported,58.44,72.19
+PN,PN,Donnelly College,Donnelly College (PN),2023,NGN (2023-2025),82.61,reported,58.44,72.19
+PN,PN,Donnelly College,Donnelly College (PN),2024,NGN (2023-2025),72.73,reported,58.44,72.19
+PN,PN,Donnelly College,Donnelly College (PN),2025,NGN (2023-2025),61.22,reported,58.44,72.19
+PN,PN,Flint Hills Area Tech College,Flint Hills Area Tech College (PN),2021,Pre-NGN (2021-2022),95,reported,91.3,98.48
+PN,PN,Flint Hills Area Tech College,Flint Hills Area Tech College (PN),2022,Pre-NGN (2021-2022),100,reported,91.3,98.48
+PN,PN,Flint Hills Area Tech College,Flint Hills Area Tech College (PN),2023,NGN (2023-2025),95.45,reported,91.3,98.48
+PN,PN,Flint Hills Area Tech College,Flint Hills Area Tech College (PN),2024,NGN (2023-2025),100,reported,91.3,98.48
+PN,PN,Flint Hills Area Tech College,Flint Hills Area Tech College (PN),2025,NGN (2023-2025),100,reported,91.3,98.48
+PN,PN,Garden City Comm. College,Garden City Comm. College (PN),2021,Pre-NGN (2021-2022),91.67,reported,100,100
+PN,PN,Garden City Comm. College,Garden City Comm. College (PN),2022,Pre-NGN (2021-2022),92,reported,100,100
+PN,PN,Garden City Comm. College,Garden City Comm. College (PN),2023,NGN (2023-2025),100,reported,100,100
+PN,PN,Garden City Comm. College,Garden City Comm. College (PN),2024,NGN (2023-2025),100,reported,100,100
+PN,PN,Garden City Comm. College,Garden City Comm. College (PN),2025,NGN (2023-2025),100,reported,100,100
+PN,PN,Highland Community College,Highland Community College (PN),2021,Pre-NGN (2021-2022),90,reported,100,100
+PN,PN,Highland Community College,Highland Community College (PN),2022,Pre-NGN (2021-2022),75,reported,100,100
+PN,PN,Highland Community College,Highland Community College (PN),2023,NGN (2023-2025),100,reported,100,100
+PN,PN,Highland Community College,Highland Community College (PN),2024,NGN (2023-2025),100,reported,100,100
+PN,PN,Highland Community College,Highland Community College (PN),2025,NGN (2023-2025),100,reported,100,100
+PN,PN,Hutchinson Comm. College,Hutchinson Comm. College (PN),2021,Pre-NGN (2021-2022),82,reported,91.11,95.97
+PN,PN,Hutchinson Comm. College,Hutchinson Comm. College (PN),2022,Pre-NGN (2021-2022),87.23,reported,91.11,95.97
+PN,PN,Hutchinson Comm. College,Hutchinson Comm. College (PN),2023,NGN (2023-2025),100,reported,91.11,95.97
+PN,PN,Hutchinson Comm. College,Hutchinson Comm. College (PN),2024,NGN (2023-2025),97.44,reported,91.11,95.97
+PN,PN,Hutchinson Comm. College,Hutchinson Comm. College (PN),2025,NGN (2023-2025),90.48,reported,91.11,95.97
+PN,PN,Johnson County Comm. College,Johnson County Comm. College (PN),2021,Pre-NGN (2021-2022),91.3,reported,94.29,95.19
+PN,PN,Johnson County Comm. College,Johnson County Comm. College (PN),2022,Pre-NGN (2021-2022),88,reported,94.29,95.19
+PN,PN,Johnson County Comm. College,Johnson County Comm. College (PN),2023,NGN (2023-2025),95.12,reported,94.29,95.19
+PN,PN,Johnson County Comm. College,Johnson County Comm. College (PN),2024,NGN (2023-2025),94.92,reported,94.29,95.19
+PN,PN,Johnson County Comm. College,Johnson County Comm. College (PN),2025,NGN (2023-2025),95.52,reported,94.29,95.19
+PN,PN,Kansas City KS Comm. College,Kansas City KS Comm. College (PN),2021,Pre-NGN (2021-2022),71.79,reported,87.1,92.39
+PN,PN,Kansas City KS Comm. College,Kansas City KS Comm. College (PN),2022,Pre-NGN (2021-2022),93.33,reported,87.1,92.39
+PN,PN,Kansas City KS Comm. College,Kansas City KS Comm. College (PN),2023,NGN (2023-2025),90.91,reported,87.1,92.39
+PN,PN,Kansas City KS Comm. College,Kansas City KS Comm. College (PN),2024,NGN (2023-2025),93.94,reported,87.1,92.39
+PN,PN,Kansas City KS Comm. College,Kansas City KS Comm. College (PN),2025,NGN (2023-2025),92.31,reported,87.1,92.39
+PN,PN,Labette Community College,Labette Community College (PN),2021,Pre-NGN (2021-2022),100,reported,100,98.41
+PN,PN,Labette Community College,Labette Community College (PN),2022,Pre-NGN (2021-2022),100,reported,100,98.41
+PN,PN,Labette Community College,Labette Community College (PN),2023,NGN (2023-2025),100,reported,100,98.41
+PN,PN,Labette Community College,Labette Community College (PN),2024,NGN (2023-2025),95.24,reported,100,98.41
+PN,PN,Labette Community College,Labette Community College (PN),2025,NGN (2023-2025),100,reported,100,98.41
+PN,PN,Manhattan Area Tech College,Manhattan Area Tech College (PN),2021,Pre-NGN (2021-2022),92.59,reported,100,97.33
+PN,PN,Manhattan Area Tech College,Manhattan Area Tech College (PN),2022,Pre-NGN (2021-2022),88,reported,100,97.33
+PN,PN,Manhattan Area Tech College,Manhattan Area Tech College (PN),2023,NGN (2023-2025),96.15,reported,100,97.33
+PN,PN,Manhattan Area Tech College,Manhattan Area Tech College (PN),2024,NGN (2023-2025),95.83,reported,100,97.33
+PN,PN,Manhattan Area Tech College,Manhattan Area Tech College (PN),2025,NGN (2023-2025),100,reported,100,97.33
+PN,PN,Mid-America College of Health Sciences,Mid-America College of Health Sciences (PN),2021,Pre-NGN (2021-2022),NA,not operating,55.56,57.94
+PN,PN,Mid-America College of Health Sciences,Mid-America College of Health Sciences (PN),2022,Pre-NGN (2021-2022),NA,new program (no rate yet),55.56,57.94
+PN,PN,Mid-America College of Health Sciences,Mid-America College of Health Sciences (PN),2023,NGN (2023-2025),47.06,reported,55.56,57.94
+PN,PN,Mid-America College of Health Sciences,Mid-America College of Health Sciences (PN),2024,NGN (2023-2025),63.89,reported,55.56,57.94
+PN,PN,Mid-America College of Health Sciences,Mid-America College of Health Sciences (PN),2025,NGN (2023-2025),62.86,reported,55.56,57.94
+PN,PN,Neosho County Comm. College,Neosho County Comm. College (PN),2021,Pre-NGN (2021-2022),96.67,reported,100,99.02
+PN,PN,Neosho County Comm. College,Neosho County Comm. College (PN),2022,Pre-NGN (2021-2022),97.83,reported,100,99.02
+PN,PN,Neosho County Comm. College,Neosho County Comm. College (PN),2023,NGN (2023-2025),100,reported,100,99.02
+PN,PN,Neosho County Comm. College,Neosho County Comm. College (PN),2024,NGN (2023-2025),97.06,reported,100,99.02
+PN,PN,Neosho County Comm. College,Neosho County Comm. College (PN),2025,NGN (2023-2025),100,reported,100,99.02
+PN,PN,Fort Hays Tech | NC - Beloit,Fort Hays Tech | NC - Beloit (PN),2021,Pre-NGN (2021-2022),100,reported,93.75,97.78
+PN,PN,Fort Hays Tech | NC - Beloit,Fort Hays Tech | NC - Beloit (PN),2022,Pre-NGN (2021-2022),100,reported,93.75,97.78
+PN,PN,Fort Hays Tech | NC - Beloit,Fort Hays Tech | NC - Beloit (PN),2023,NGN (2023-2025),100,reported,93.75,97.78
+PN,PN,Fort Hays Tech | NC - Beloit,Fort Hays Tech | NC - Beloit (PN),2024,NGN (2023-2025),100,reported,93.75,97.78
+PN,PN,Fort Hays Tech | NC - Beloit,Fort Hays Tech | NC - Beloit (PN),2025,NGN (2023-2025),93.33,reported,93.75,97.78
+PN,PN,Fort Hays Tech | NC - Hays,Fort Hays Tech | NC - Hays (PN),2021,Pre-NGN (2021-2022),75.68,reported,83.78,93.01
+PN,PN,Fort Hays Tech | NC - Hays,Fort Hays Tech | NC - Hays (PN),2022,Pre-NGN (2021-2022),81.25,reported,83.78,93.01
+PN,PN,Fort Hays Tech | NC - Hays,Fort Hays Tech | NC - Hays (PN),2023,NGN (2023-2025),100,reported,83.78,93.01
+PN,PN,Fort Hays Tech | NC - Hays,Fort Hays Tech | NC - Hays (PN),2024,NGN (2023-2025),85.71,reported,83.78,93.01
+PN,PN,Fort Hays Tech | NC - Hays,Fort Hays Tech | NC - Hays (PN),2025,NGN (2023-2025),93.33,reported,83.78,93.01
+PN,PN,Salina Area Technical College,Salina Area Technical College (PN),2021,Pre-NGN (2021-2022),100,reported,96,94.56
+PN,PN,Salina Area Technical College,Salina Area Technical College (PN),2022,Pre-NGN (2021-2022),82.35,reported,96,94.56
+PN,PN,Salina Area Technical College,Salina Area Technical College (PN),2023,NGN (2023-2025),94.74,reported,96,94.56
+PN,PN,Salina Area Technical College,Salina Area Technical College (PN),2024,NGN (2023-2025),93.1,reported,96,94.56
+PN,PN,Salina Area Technical College,Salina Area Technical College (PN),2025,NGN (2023-2025),95.83,reported,96,94.56
+PN,PN,Seward County Comm. College,Seward County Comm. College (PN),2021,Pre-NGN (2021-2022),87.5,reported,81.48,89.68
+PN,PN,Seward County Comm. College,Seward County Comm. College (PN),2022,Pre-NGN (2021-2022),64,reported,81.48,89.68
+PN,PN,Seward County Comm. College,Seward County Comm. College (PN),2023,NGN (2023-2025),94.44,reported,81.48,89.68
+PN,PN,Seward County Comm. College,Seward County Comm. College (PN),2024,NGN (2023-2025),92,reported,81.48,89.68
+PN,PN,Seward County Comm. College,Seward County Comm. College (PN),2025,NGN (2023-2025),82.61,reported,81.48,89.68
+PN,PN,Washburn Tech,Washburn Tech (PN),2021,Pre-NGN (2021-2022),83.87,reported,97.33,99.07
+PN,PN,Washburn Tech,Washburn Tech (PN),2022,Pre-NGN (2021-2022),87.5,reported,97.33,99.07
+PN,PN,Washburn Tech,Washburn Tech (PN),2023,NGN (2023-2025),100,reported,97.33,99.07
+PN,PN,Washburn Tech,Washburn Tech (PN),2024,NGN (2023-2025),97.22,reported,97.33,99.07
+PN,PN,Washburn Tech,Washburn Tech (PN),2025,NGN (2023-2025),100,reported,97.33,99.07
+PN,PN,WSU Tech,WSU Tech (PN),2021,Pre-NGN (2021-2022),78.72,reported,91.6,88.34
+PN,PN,WSU Tech,WSU Tech (PN),2022,Pre-NGN (2021-2022),83.84,reported,91.6,88.34
+PN,PN,WSU Tech,WSU Tech (PN),2023,NGN (2023-2025),91.51,reported,91.6,88.34
+PN,PN,WSU Tech,WSU Tech (PN),2024,NGN (2023-2025),95.28,reported,91.6,88.34
+PN,PN,WSU Tech,WSU Tech (PN),2025,NGN (2023-2025),78.22,reported,91.6,88.34
