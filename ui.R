@@ -98,8 +98,9 @@ shinyUI(navbarPage(
                        selected = c("University of Kansas SON (BSN)",
                                     "Johnson County Comm. College (ADN)",
                                     "Kansas City KS Comm. College (ADN)"),
-                       multiple = TRUE, options = list(maxItems = 3)),
-        helpText("Three programs at most so each line keeps a distinct,",
+                       multiple = TRUE, options = list(maxItems = 3, plugins = list("remove_button"))),
+        helpText("Type any part of a name to search. Click x to remove a program.",
+                 "Three programs at most so each linke keeps a distinct,",
                  "colorblind-safe color. The Kansas rate for the matching",
                  "exam is the gray reference line.")
       )),
