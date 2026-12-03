@@ -10,16 +10,15 @@ shinyUI(navbarPage(
     fluidRow(column(8, offset = 1,
       h2("Which Kansas nursing programs produce licensure-ready graduates?"),
       p("This app explores first-time NCLEX pass rates for every Kansas",
-        "registered nurse (RN) and practical nurse (PN) education program",
-        "from 2021 to 2025. It was built for a hospital nursing-workforce",
-        "committee deciding which schools to prioritize for clinical",
-        "partnerships and new-graduate hiring."),
+        "registered nurse (RN) program, both associate degree (ADN) and",
+        "bachelor's degree (BSN), and every practical nurse (PN) education program",
+        "from 2021 to 2025."),
       h4("What you can do here"),
       tags$ul(
         tags$li(strong("Statewide trend:"), " compare Kansas with the national pass rate, before and after the Next Generation NCLEX (NGN) launched in April 2023."),
         tags$li(strong("Program spread:"), " see how widely programs vary each year, by degree type."),
-        tags$li(strong("Heat map:"), " scan every program across all five years and spot those below a chosen threshold."),
-        tags$li(strong("Compare programs:"), " pick specific schools and plot them against the Kansas rate."),
+        tags$li(strong("Heat map:"), " scan every program across all five years and identify those below a chosen threshold."),
+        tags$li(strong("Compare programs:"), " choose specific schools and plot them against the Kansas rate."),
         tags$li(strong("Partner scorecard:"), " a sortable, downloadable table that flags programs by how consistently they met the threshold after NGN.")
       ),
       h4("Where the data come from"),
@@ -28,11 +27,12 @@ shinyUI(navbarPage(
         "(pass rates obtained from NCS Pearson and NCSBN, 1/12/2026). The PDFs",
         "were transcribed to CSV, verified against each program's published",
         "3-year average, and reshaped to tidy format (R/01_clean_data.R)."),
-      h4("Read with care"),
+      h4("Potential limitations"),
       tags$ul(
-        tags$li("KSBN publishes rates, not candidate counts. A program with 8 graduates moves 12.5 points per test taker, so small programs swing widely."),
-        tags$li("Pass rates are one outcome. They say nothing about cost, clinical hours, retention, or graduate fit."),
-        tags$li("'New', 'no data' and 'no graduates' cells are kept as statuses, never treated as zero.")
+        tags$li(strong("Small programs vary more."), " The state reports percentages, not how many graduates tested. In a class of 8, one result moves the rate significantly."),
+        tags$li(strong("Pass rates are not the whole picture."), " They do nt reflect cost, clinical training, or retention."),
+        tags$li(strong("Blank years are not zeros."), " A 'new' or 'n/a' cell means a program had no reportable rate that year, not that no one passed."),
+        tags$li(strong("The exam changed in 2023."), " Rates before and after the Next Generation NCLEX are not directly comparable, so only programs within the same period should be compared.")
       ),
       br()
     ))
